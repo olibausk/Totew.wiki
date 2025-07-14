@@ -31,3 +31,6 @@ Ausgaben: Biete mit / Bin raus
 
 !pricenpchorse
 Randomauswahl für einen Preis bei einer NPC Auktion. Preise sind gleichgewichtet von 20 - 100 $ in 5$ Schritten. Eine 1% Sonderauswahl für 1000 $ bei der der Käufer insolvent ist ist ebenfalls dabei.
+
+!gender
+50/50 Chance auf Männlich/Weiblich für Kälber und Babys
