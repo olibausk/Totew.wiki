@@ -1,4 +1,5 @@
 Aktuelle Commands:
+
 !horse
 Gewichtete Randomauswahl für die Gesundheit der Pferde einzelner Chars. 
 80% Chance das es dem Pferd gut geht
@@ -34,3 +35,29 @@ Randomauswahl für einen Preis bei einer NPC Auktion. Preise sind gleichgewichte
 
 !gender
 50/50 Chance auf Männlich/Weiblich für Kälber und Babys
+
+!start
+Lobby ist eröffnet und liegt beim markierten Ersteller des Commands markiert zu Füßen
+
+!buycattle [Rasse] [Geschlecht] [Alter]
+Erlaubte Werte:
+Rasse: BlackAngus, FloridaCracker
+Geschlecht: Bulle, Kuh
+Alter: 1, 3, 5
+Mit entsprechenden Preisen für die jeweilige Auswahl +-15$
+Preis
+Black Angus
+Bulle 1 Jahr 50$
+Bulle 3 Jahre 80$
+Bulle 5 70$ 
+Kuh 1Jahr 40$
+Kuh 3 Jahre 70$
+Kuh 5 Jahre 60$
+
+Florida Cracker 
+Bulle 1 Jahr 40$
+Bulle 3 Jahre 65$
+Bulle 5 Jahre 50$
+Kuh 1 Jahr 30$
+Kuh 3 Jahre 45$
+Kuh 5 Jahre 35$
